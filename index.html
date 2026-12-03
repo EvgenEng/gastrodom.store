@@ -230,9 +230,9 @@ button{font:inherit;color:inherit}
 
 /* доставка */
 .terms{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--card)}
-.term{padding:30px 28px;display:grid;gap:8px;min-width:0}
+.term{padding:30px 28px;display:grid;gap:8px;min-width:0;align-content:start}
 .term+.term{border-left:1px solid var(--line)}
-.term .big{font-family:var(--display);font-size:40px;font-weight:600;color:var(--wine);line-height:1}
+.term .big{font-family:var(--display);font-size:clamp(30px,2.7vw,38px);font-weight:600;color:var(--wine);line-height:1}
 .term p{font-size:14px;color:var(--ink-soft)}
 @media (max-width:860px){.terms{grid-template-columns:1fr}.term+.term{border-left:0;border-top:1px solid var(--line)}}
 
@@ -466,7 +466,7 @@ button{font:inherit;color:inherit}
         <div>
           <span class="script">для дома и семьи</span>
           <h2>Меню GASTRODOM</h2>
-          <p>Цены указаны за 100 граммов, у наборов — за набор. Вес выбираете сами: от 100 граммов, с шагом 100 граммов.</p>
+          <p>Цены указаны за 100 граммов, у наборов — за набор.</p>
         </div>
         <button class="toggle" type="button" id="menu-toggle" aria-expanded="false" aria-controls="menu-body">
           <span>Открыть меню</span>
@@ -526,8 +526,8 @@ button{font:inherit;color:inherit}
       </div>
       <div class="terms">
         <div class="term"><div class="big">3–7 дней</div><p>Срок изготовления зависит от технологии и продукта. Так мы сохраняем свежесть каждой партии.</p></div>
-        <div class="term"><div class="big">Бесплатно</div><p>Доставка в ваш ЖК. Условия для вашего адреса уточнит менеджер.</p></div>
-        <div class="term"><div class="big">14–21 день</div><p>Срок годности большинства копчёных деликатесов. Колбасы и рулеты — до 14 дней.</p></div>
+        <div class="term"><div class="big">Бесплатная доставка</div><p>В пределах МКАД при заказе от 5000 рублей. Условия для вашего адреса уточнит менеджер.</p></div>
+        <div class="term"><div class="big">14–21 день</div><p>Средний срок годности нашей продукции: мы не используем химические добавки для его увеличения.</p></div>
       </div>
     </div>
   </section>
