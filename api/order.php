@@ -54,7 +54,7 @@ foreach ((array)($in['items'] ?? []) as $row) {
     if (!isset($catalog[$id])) { continue; }
     $p = $catalog[$id];
     if ($p['unit'] === 'шт') {
-        if ($q < 1 || $q > 10) { $fail("Количество «{$p['name']}» — от 1 до 10 шт."); }
+        if ($q < 1 || $q > 30) { $fail("Количество «{$p['name']}» — от 1 до 30 шт."); }
         $sum = $p['price'] * $q;
     } else {
         if ($q < 100 || $q > 5000 || $q % 100 !== 0) { $fail("Вес «{$p['name']}» — от 100 г до 5 кг, с шагом 100 г."); }
